@@ -132,6 +132,14 @@ img{display:block;max-width:100%}
 @keyframes fadeUpSmall{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @keyframes archUncover{from{clip-path:inset(0 0 100% 0);transform:scale(1.04)}to{clip-path:inset(0 0 0 0);transform:scale(1)}}
 @keyframes featuredRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.nuevos-section{padding-top:72px;padding-bottom:16px}
+.badge-nuevo{display:inline-flex;align-items:center;gap:5px;background:#c9a84c;color:#fff;font-size:9px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:20px;margin-bottom:12px}
+.watch-card-nuevo{position:relative}
+.watch-card-nuevo::before{content:'✦ NUEVO';position:absolute;top:12px;left:12px;z-index:10;background:#c9a84c;color:#0b0b0e;font-size:9px;font-weight:800;letter-spacing:.8px;padding:4px 10px;border-radius:12px}
+.gallery-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.gallery-thumbs::-webkit-scrollbar{display:none}
+.gallery-thumb{width:52px;height:52px;border-radius:8px;object-fit:cover;flex-shrink:0;cursor:pointer;opacity:.6;border:2px solid transparent;transition:opacity .2s,border-color .2s}
+.gallery-thumb.active,.gallery-thumb:hover{opacity:1;border-color:#c9a84c}
 @media(max-width:1024px){.guarantees-grid{grid-template-columns:repeat(2,1fr)}.catalogue-grid{grid-template-columns:repeat(2,1fr)}.reviews-grid{grid-template-columns:repeat(2,1fr)}.footer-columns{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.topbar-nav{display:none}.hero-title{font-size:38px;line-height:44px}.hero-arch-wrap{height:260px}.featured-wrap{padding:0 4%}.featured-card{width:100%}.featured-thumb{width:72px;height:72px}.featured-title{font-size:22px;line-height:27px}.guarantees-grid{grid-template-columns:1fr;gap:24px}.section-header{flex-direction:column;align-items:flex-start}.catalogue-grid{grid-template-columns:1fr}.watch-img-well{height:340px}.step-card{width:280px}.reviews-grid{grid-template-columns:1fr}.closing{text-align:left}.closing-actions{flex-direction:column;align-items:flex-start}.footer-legal{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important}.hero-eyebrow,.hero-reveal-group,.featured-card,.guarantee-item,.step-card,.review-card{opacity:1!important;transform:none!important}.hero-line{transform:none!important}.hero-arch-img{clip-path:none!important;transform:none!important}.guarantees-hairline{transform:scaleX(1)!important}.watch-img{transform:none!important}}
@@ -147,7 +155,7 @@ img{display:block;max-width:100%}
     </svg>
   </a>
   <nav class="topbar-nav" aria-label="Navegación principal">
-    <a href="#catalogo">Catálogo</a>
+    <a href="#nuevos">Nuevos</a><a href="#catalogo">Catálogo</a>
     <a href="#proceso">Proceso</a>
     <a href="#garantias">Garantías</a>
     <a href="#contacto">Contacto</a>
@@ -219,6 +227,56 @@ img{display:block;max-width:100%}
       </div>
     </div>
   </section>
+
+  <section id="nuevos" class="nuevos-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="badge-nuevo">✦ Recién llegados</span>
+          <h2 class="section-heading">Nuevos en la Colección</h2>
+        </div>
+      </div>
+      <div class="catalogue-grid" data-reveal style="margin-top:36px">
+
+        <!-- Orient Star Automatic — Ice Blue -->
+        <div class="watch-card watch-card-nuevo" style="cursor:default">
+          <div class="watch-img-well" id="orient-star-well">
+            <img src="https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-box.jpg" alt="Orient Star Automatic Ice Blue" class="watch-img" id="orient-star-main">
+          </div>
+          <div class="gallery-thumbs">
+            <img src="https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-box.jpg" alt="En caja" class="gallery-thumb active" onclick="switchImg('orient-star-main',this,'https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-box.jpg')">
+            <img src="https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-front.jpg" alt="Vista frontal" class="gallery-thumb" onclick="switchImg('orient-star-main',this,'https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-front.jpg')">
+            <img src="https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-hand1.jpg" alt="En mano" class="gallery-thumb" onclick="switchImg('orient-star-main',this,'https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-hand1.jpg')">
+            <img src="https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-hand2.jpg" alt="Detalle esfera" class="gallery-thumb" onclick="switchImg('orient-star-main',this,'https://storage.googleapis.com/marbellasol-media/relojes-santiago/nuevos/orient-star-hand2.jpg')">
+          </div>
+          <div class="watch-info">
+            <p class="watch-brand">ORIENT STAR</p>
+            <div class="watch-row">
+              <h3 class="watch-title">Automatic — Ice Blue Dial</h3>
+              <div class="watch-price-col">
+                <p class="watch-price">€580</p>
+                <span class="watch-stock">EN STOCK</span>
+              </div>
+            </div>
+            <p style="font-size:12px;color:#9ca3af;margin-top:6px;line-height:1.5">Movimiento automático japonés · Reserva de marcha 50h · Esfera azul cielo · Brazalete de acero</p>
+            <a href="https://wa.me/34604100862?text=Hola%20Santiago%2C%20estoy%20interesado%20en%20el%20Orient%20Star%20Automatic%20Ice%20Blue%20por%20580%E2%82%AC" target="_blank" rel="noopener noreferrer"
+              style="display:block;text-align:center;margin-top:12px;background:#c9a84c;color:#0b0b0e;font-size:12px;font-weight:700;padding:9px 16px;border-radius:24px;text-decoration:none;letter-spacing:.4px">
+              💬 Contactar por WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script>
+  function switchImg(imgId, thumb, src) {
+    document.getElementById(imgId).src = src;
+    thumb.closest('.watch-card-nuevo').querySelectorAll('.gallery-thumb').forEach(function(t){t.classList.remove('active');});
+    thumb.classList.add('active');
+  }
+  </script>
 
   <section id="catalogo" class="catalogue">
     <div class="container">
@@ -435,7 +493,7 @@ img{display:block;max-width:100%}
       <p class="footer-tagline">Alta Relojería · Compra Segura con Wallapop</p>
     </div>
     <div class="footer-columns">
-      <div><h3 class="footer-col-title">NAVEGACIÓN</h3><ul class="footer-links"><li><a href="#catalogo">Catálogo</a></li><li><a href="#proceso">Proceso de Compra</a></li><li><a href="#garantias">Garantías</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+      <div><h3 class="footer-col-title">NAVEGACIÓN</h3><ul class="footer-links"><li><a href="#nuevos">Nuevos</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#proceso">Proceso de Compra</a></li><li><a href="#garantias">Garantías</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
       <div><h3 class="footer-col-title">CATEGORÍAS</h3><ul class="footer-links"><li><a href="https://es.wallapop.com/user/santiagol-19010073" target="_blank" rel="noopener noreferrer">Rolex</a></li><li><a href="https://es.wallapop.com/user/santiagol-19010073" target="_blank" rel="noopener noreferrer">Omega</a></li><li><a href="https://es.wallapop.com/user/santiagol-19010073" target="_blank" rel="noopener noreferrer">Tag Heuer</a></li><li><a href="https://es.wallapop.com/user/santiagol-19010073" target="_blank" rel="noopener noreferrer">Tudor</a></li><li><a href="https://es.wallapop.com/user/santiagol-19010073" target="_blank" rel="noopener noreferrer">Cartier</a></li></ul></div>
       <div><h3 class="footer-col-title">LEGAL</h3><ul class="footer-links"><li><a href="#contacto">Términos y Condiciones</a></li><li><a href="#contacto">Política de Privacidad</a></li><li><a href="#proceso">Envíos y Devoluciones</a></li></ul></div>
       <div><h3 class="footer-col-title">CONTACTO</h3><ul class="footer-links"><li><a href="https://wa.me/34604100862" target="_blank" rel="noopener noreferrer">WhatsApp</a></li><li><a href="https://es.wallapop.com/user/santiagol-19010073" target="_blank" rel="noopener noreferrer">Wallapop</a></li></ul></div>
